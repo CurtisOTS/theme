@@ -1,0 +1,13 @@
+[Theme]
+DisplayName=OTS Light
+
+[Control Panel\Desktop]
+Wallpaper=C:\Windows\Web\Wallpaper\OTS-Light\light.jpg
+TileWallpaper=0
+WallpaperStyle=10
+
+[VisualStyles]
+Path=%SystemRoot%\resources\themes\Aero\Aero.msstyles
+ColorStyle=NormalColor
+Size=NormalSize
+AutoColorization=1

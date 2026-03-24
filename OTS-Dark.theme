@@ -1,0 +1,13 @@
+[Theme]
+DisplayName=OTS Dark
+
+[Control Panel\Desktop]
+Wallpaper=C:\Windows\Web\Wallpaper\OTS-Dark\dark.jpg
+TileWallpaper=0
+WallpaperStyle=10
+
+[VisualStyles]
+Path=%SystemRoot%\resources\themes\Aero\Aero.msstyles
+ColorStyle=Dark
+Size=NormalSize
+AutoColorization=1
